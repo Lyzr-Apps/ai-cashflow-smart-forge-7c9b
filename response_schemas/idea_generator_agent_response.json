@@ -1,0 +1,60 @@
+{
+  "agent_name": "Idea Generator Agent",
+  "agent_id": "699b9b2f6aebb68b8d73f303",
+  "description": "Generates randomized online money-making ideas across selected categories (AI services, digital products, freelancing, passive income, quick cash). Produces detailed 15-20 step implementation blueprints with specific tools, platforms, resources, estimated timelines, earning potential, and real examples. Also handles follow-up questions about generated ideas.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "title": "string",
+    "category": "string",
+    "difficulty": "string",
+    "estimatedEarnings": "string",
+    "timeToFirstDollar": "string",
+    "summary": "string",
+    "steps": [
+      {
+        "stepNumber": "number",
+        "title": "string",
+        "description": "string",
+        "tools": [
+          "string"
+        ],
+        "proTip": "string"
+      }
+    ],
+    "answer": "string",
+    "additionalResources": [
+      "string"
+    ],
+    "relatedSteps": [
+      "number"
+    ]
+  },
+  "example_response": {
+    "title": "sample string",
+    "category": "sample string",
+    "difficulty": "sample string",
+    "estimatedEarnings": "sample string",
+    "timeToFirstDollar": "sample string",
+    "summary": "sample string",
+    "steps": [
+      {
+        "stepNumber": 0,
+        "title": "sample string",
+        "description": "sample string",
+        "tools": [
+          "sample string"
+        ],
+        "proTip": "sample string"
+      }
+    ],
+    "answer": "sample string",
+    "additionalResources": [
+      "sample string"
+    ],
+    "relatedSteps": [
+      0
+    ]
+  }
+}

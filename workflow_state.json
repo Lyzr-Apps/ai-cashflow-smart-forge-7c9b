@@ -1,0 +1,18 @@
+{
+  "agents": {
+    "idea_generator_agent": {
+      "agent_id": "699b9b2f6aebb68b8d73f303",
+      "name": "Idea Generator Agent",
+      "provider_id": "perplexity",
+      "model": "sonar-pro",
+      "agent_type": "text",
+      "capabilities": {
+        "image_output": false,
+        "voice": false,
+        "file_output": false
+      }
+    }
+  },
+  "knowledge_bases": {},
+  "schedules": {}
+}
